@@ -1,0 +1,814 @@
+[
+    {
+        "issue_type": "payslip",
+        "primary": "Finance",
+        "secondary": [
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "attendance_system",
+        "primary": "HR",
+        "secondary": [
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "expense_portal",
+        "primary": "Finance",
+        "secondary": [
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "employee_onboarding",
+        "primary": "HR",
+        "secondary": [
+            "IT",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "email_access",
+        "primary": "IT",
+        "secondary": [
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "vpn_connectivity",
+        "primary": "IT",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "laptop_issuance",
+        "primary": "IT",
+        "secondary": [
+            "HR",
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "travel_reimbursement",
+        "primary": "Finance",
+        "secondary": [
+            "Admin",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "performance_appraisal",
+        "primary": "HR",
+        "secondary": [
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "parking_issue",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "vendor_payment",
+        "primary": "Finance",
+        "secondary": [
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "contract_review",
+        "primary": "Legal",
+        "secondary": [
+            "Procurement",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "recruitment_request",
+        "primary": "HR",
+        "secondary": [
+            "Operations",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "training_budget",
+        "primary": "Finance",
+        "secondary": [
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "printer_access",
+        "primary": "IT",
+        "secondary": [
+            "Admin",
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "office_relocation",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities",
+            "IT",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "customer_invoice",
+        "primary": "Finance",
+        "secondary": [
+            "Sales",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "software_license",
+        "primary": "IT",
+        "secondary": [
+            "Procurement",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "leave_balance",
+        "primary": "HR",
+        "secondary": [
+            "Payroll"
+        ]
+    },
+    {
+        "issue_type": "warehouse_access",
+        "primary": "Operations",
+        "secondary": [
+            "Admin",
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "marketing_spend",
+        "primary": "Finance",
+        "secondary": [
+            "Marketing",
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "desk_relocation",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities",
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "tax_form",
+        "primary": "Finance",
+        "secondary": [
+            "Payroll",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "safety_complaint",
+        "primary": "Facilities",
+        "secondary": [
+            "HR",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "crm_access",
+        "primary": "IT",
+        "secondary": [
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "purchase_order",
+        "primary": "Procurement",
+        "secondary": [
+            "Finance",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "client_nda",
+        "primary": "Legal",
+        "secondary": [
+            "Sales",
+            "Marketing"
+        ]
+    },
+    {
+        "issue_type": "conference_room",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities",
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "shift_change",
+        "primary": "HR",
+        "secondary": [
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "inventory_discrepancy",
+        "primary": "Operations",
+        "secondary": [
+            "Procurement",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "payroll_report",
+        "primary": "Payroll",
+        "secondary": [
+            "Finance",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "badge_access",
+        "primary": "Admin",
+        "secondary": [
+            "IT",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "legal_notice",
+        "primary": "Legal",
+        "secondary": [
+            "HR",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "employee_termination",
+        "primary": "HR",
+        "secondary": [
+            "IT",
+            "Finance",
+            "Payroll"
+        ]
+    },
+    {
+        "issue_type": "server_outage",
+        "primary": "IT",
+        "secondary": [
+            "Operations",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "insurance_claim",
+        "primary": "HR",
+        "secondary": [
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "keycard_access",
+        "primary": "Facilities",
+        "secondary": [
+            "Admin",
+            "IT"
+        ]
+    },
+    {
+        "issue_type": "sales_commission",
+        "primary": "Finance",
+        "secondary": [
+            "Sales",
+            "Payroll"
+        ]
+    },
+    {
+        "issue_type": "brand_guidelines",
+        "primary": "Marketing",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "sample_request",
+        "primary": "Operations",
+        "secondary": [
+            "Sales",
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "data_backup",
+        "primary": "IT",
+        "secondary": [
+            "Operations",
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "employee_po",
+        "primary": "HR",
+        "secondary": [
+            "Admin",
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "gst_invoice",
+        "primary": "Finance",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "production_downtime",
+        "primary": "Operations",
+        "secondary": [
+            "IT",
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "social_media",
+        "primary": "Marketing",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "courier_service",
+        "primary": "Admin",
+        "secondary": [
+            "Operations",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "bonus_payment",
+        "primary": "Finance",
+        "secondary": [
+            "HR",
+            "Payroll"
+        ]
+    },
+    {
+        "issue_type": "desk_phone",
+        "primary": "IT",
+        "secondary": [
+            "Admin",
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "background_verification",
+        "primary": "HR",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "cafeteria_feedback",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "quality_audit",
+        "primary": "Operations",
+        "secondary": [
+            "Legal",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "digital_signature",
+        "primary": "IT",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "offer_letter",
+        "primary": "HR",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "air_conditioning",
+        "primary": "Facilities",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "procurement_card",
+        "primary": "Finance",
+        "secondary": [
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "training_material",
+        "primary": "HR",
+        "secondary": [
+            "IT",
+            "Marketing"
+        ]
+    },
+    {
+        "issue_type": "equipment_calibration",
+        "primary": "Operations",
+        "secondary": [
+            "Facilities",
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "confidentiality_breach",
+        "primary": "Legal",
+        "secondary": [
+            "IT",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "wifi_guest_access",
+        "primary": "IT",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "expense_approval",
+        "primary": "Finance",
+        "secondary": [
+            "HR",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "interview_scheduling",
+        "primary": "HR",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "elevator_maintenance",
+        "primary": "Facilities",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "sales_forecast",
+        "primary": "Sales",
+        "secondary": [
+            "Finance",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "rfi_response",
+        "primary": "Sales",
+        "secondary": [
+            "Legal",
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "statutory_compliance",
+        "primary": "Legal",
+        "secondary": [
+            "Finance",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "water_supply",
+        "primary": "Facilities",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "hardware_disposal",
+        "primary": "IT",
+        "secondary": [
+            "Admin",
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "relocation_reimbursement",
+        "primary": "Finance",
+        "secondary": [
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "customer_complaint",
+        "primary": "Sales",
+        "secondary": [
+            "Operations",
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "power_outage",
+        "primary": "Facilities",
+        "secondary": [
+            "IT",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "salary_certificate",
+        "primary": "Payroll",
+        "secondary": [
+            "HR",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "event_logistics",
+        "primary": "Marketing",
+        "secondary": [
+            "Admin",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "api_access",
+        "primary": "IT",
+        "secondary": [
+            "Sales",
+            "Marketing"
+        ]
+    },
+    {
+        "issue_type": "safety_drill",
+        "primary": "Facilities",
+        "secondary": [
+            "HR",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "vendor_contract",
+        "primary": "Legal",
+        "secondary": [
+            "Procurement",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "fare_reimbursement",
+        "primary": "Finance",
+        "secondary": [
+            "Admin",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "desk_allocation",
+        "primary": "Admin",
+        "secondary": [
+            "HR",
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "master_data_update",
+        "primary": "IT",
+        "secondary": [
+            "HR",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "reference_check",
+        "primary": "HR",
+        "secondary": [
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "inventory_audit",
+        "primary": "Operations",
+        "secondary": [
+            "Finance",
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "fire_extinguisher",
+        "primary": "Facilities",
+        "secondary": [
+            "Admin",
+            "Safety"
+        ]
+    },
+    {
+        "issue_type": "ad_campaign",
+        "primary": "Marketing",
+        "secondary": [
+            "Finance",
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "stock_transfer",
+        "primary": "Operations",
+        "secondary": [
+            "Procurement",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "internet_outage",
+        "primary": "IT",
+        "secondary": [
+            "Admin",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "loan_application",
+        "primary": "Finance",
+        "secondary": [
+            "HR",
+            "Payroll"
+        ]
+    },
+    {
+        "issue_type": "leave_encashment",
+        "primary": "HR",
+        "secondary": [
+            "Finance",
+            "Payroll"
+        ]
+    },
+    {
+        "issue_type": "sop_update",
+        "primary": "Operations",
+        "secondary": [
+            "HR",
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "recycling_program",
+        "primary": "Facilities",
+        "secondary": [
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "trade_show",
+        "primary": "Marketing",
+        "secondary": [
+            "Sales",
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "escalation_matrix",
+        "primary": "HR",
+        "secondary": [
+            "Operations",
+            "Sales"
+        ]
+    },
+    {
+        "issue_type": "data_retention",
+        "primary": "Legal",
+        "secondary": [
+            "IT",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "seating_layout",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "pipeline_report",
+        "primary": "Sales",
+        "secondary": [
+            "IT",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "calibration_service",
+        "primary": "Operations",
+        "secondary": [
+            "Procurement"
+        ]
+    },
+    {
+        "issue_type": "biometric_device",
+        "primary": "IT",
+        "secondary": [
+            "HR",
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "vendor_evaluation",
+        "primary": "Procurement",
+        "secondary": [
+            "Operations",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "work_from_home",
+        "primary": "HR",
+        "secondary": [
+            "IT",
+            "Admin"
+        ]
+    },
+    {
+        "issue_type": "security_patch",
+        "primary": "IT",
+        "secondary": [
+            "Legal",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "product_launch",
+        "primary": "Marketing",
+        "secondary": [
+            "Sales",
+            "Operations",
+            "Legal"
+        ]
+    },
+    {
+        "issue_type": "night_shift_allowance",
+        "primary": "Payroll",
+        "secondary": [
+            "HR",
+            "Operations"
+        ]
+    },
+    {
+        "issue_type": "copier_paper",
+        "primary": "Admin",
+        "secondary": [
+            "Facilities"
+        ]
+    },
+    {
+        "issue_type": "return_merchandise",
+        "primary": "Operations",
+        "secondary": [
+            "Sales",
+            "Finance"
+        ]
+    },
+    {
+        "issue_type": "trademark_registration",
+        "primary": "Legal",
+        "secondary": [
+            "Marketing"
+        ]
+    },
+    {
+        "issue_type": "sales_incentive",
+        "primary": "Finance",
+        "secondary": [
+            "Sales",
+            "HR"
+        ]
+    },
+    {
+        "issue_type": "building_evacuation",
+        "primary": "Facilities",
+        "secondary": [
+            "HR",
+            "Admin"
+        ]
+    }
+]

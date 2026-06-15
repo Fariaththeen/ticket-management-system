@@ -1,0 +1,1926 @@
+[
+    {
+        "department": "HR",
+        "text": "Need leave approval for next week"
+    },
+    {
+        "department": "HR",
+        "text": "Attendance marked absent incorrectly"
+    },
+    {
+        "department": "HR",
+        "text": "Need experience certificate"
+    },
+    {
+        "department": "HR",
+        "text": "Want information about maternity leave"
+    },
+    {
+        "department": "Finance",
+        "text": "Salary not credited this month"
+    },
+    {
+        "department": "Finance",
+        "text": "Travel reimbursement is pending"
+    },
+    {
+        "department": "Finance",
+        "text": "Incorrect tax deduction in payslip"
+    },
+    {
+        "department": "Finance",
+        "text": "Bonus amount is missing"
+    },
+    {
+        "department": "IT",
+        "text": "VPN is not connecting"
+    },
+    {
+        "department": "IT",
+        "text": "Unable to login to company email"
+    },
+    {
+        "department": "IT",
+        "text": "Laptop is not starting"
+    },
+    {
+        "department": "IT",
+        "text": "Need software installation"
+    },
+    {
+        "department": "Admin",
+        "text": "Need replacement ID card"
+    },
+    {
+        "department": "Admin",
+        "text": "Office chair is damaged"
+    },
+    {
+        "department": "Admin",
+        "text": "Parking slot request"
+    },
+    {
+        "department": "Admin",
+        "text": "Transportation facility issue"
+    },
+    {
+        "department": "IT",
+        "text": "WiFi keeps disconnecting every 10 minutes"
+    },
+    {
+        "department": "IT",
+        "text": "Printer not working on the 3rd floor"
+    },
+    {
+        "department": "IT",
+        "text": "Software license expired for Adobe suite"
+    },
+    {
+        "department": "IT",
+        "text": "Request for additional monitor"
+    },
+    {
+        "department": "IT",
+        "text": "Password reset request for ERP system"
+    },
+    {
+        "department": "IT",
+        "text": "Email not syncing on mobile device"
+    },
+    {
+        "department": "IT",
+        "text": "Blue screen error on work laptop"
+    },
+    {
+        "department": "IT",
+        "text": "Need access to shared drive"
+    },
+    {
+        "department": "IT",
+        "text": "Zoom audio not working during meetings"
+    },
+    {
+        "department": "IT",
+        "text": "Ticket not generating in helpdesk portal"
+    },
+    {
+        "department": "IT",
+        "text": "Docking station not charging laptop"
+    },
+    {
+        "department": "IT",
+        "text": "Antivirus blocking important application"
+    },
+    {
+        "department": "IT",
+        "text": "Unable to connect to remote desktop"
+    },
+    {
+        "department": "IT",
+        "text": "Keyboard keys not responding"
+    },
+    {
+        "department": "IT",
+        "text": "Need data recovery from crashed hard drive"
+    },
+    {
+        "department": "HR",
+        "text": "Request for change in shift timings"
+    },
+    {
+        "department": "HR",
+        "text": "Medical insurance claim rejected"
+    },
+    {
+        "department": "HR",
+        "text": "Need copy of offer letter"
+    },
+    {
+        "department": "HR",
+        "text": "Leave balance not updated correctly"
+    },
+    {
+        "department": "HR",
+        "text": "Request for unpaid leave extension"
+    },
+    {
+        "department": "HR",
+        "text": "Work from home policy clarification"
+    },
+    {
+        "department": "HR",
+        "text": "Update nominee details in insurance"
+    },
+    {
+        "department": "HR",
+        "text": "Complaint about workplace harassment"
+    },
+    {
+        "department": "HR",
+        "text": "Request for paternity leave"
+    },
+    {
+        "department": "HR",
+        "text": "Need address change in records"
+    },
+    {
+        "department": "HR",
+        "text": "Relieving letter not received after exit"
+    },
+    {
+        "department": "HR",
+        "text": "Attendance device not recognizing fingerprint"
+    },
+    {
+        "department": "HR",
+        "text": "Request for training reimbursement"
+    },
+    {
+        "department": "HR",
+        "text": "Need clarification on variable pay"
+    },
+    {
+        "department": "HR",
+        "text": "Request for flexible work hours"
+    },
+    {
+        "department": "Finance",
+        "text": "Reimbursement for client dinner not processed"
+    },
+    {
+        "department": "Finance",
+        "text": "Wrong bank account number in records"
+    },
+    {
+        "department": "Finance",
+        "text": "Need duplicate payslip for loan application"
+    },
+    {
+        "department": "Finance",
+        "text": "PF contribution not reflecting in passbook"
+    },
+    {
+        "department": "Finance",
+        "text": "Request for advance salary"
+    },
+    {
+        "department": "Finance",
+        "text": "Tax exemption proof submission link not working"
+    },
+    {
+        "department": "Finance",
+        "text": "Overdue vendor payment needs approval"
+    },
+    {
+        "department": "Finance",
+        "text": "Missing HRA allowance in this month's salary"
+    },
+    {
+        "department": "Finance",
+        "text": "Need invoice for laptop purchase"
+    },
+    {
+        "department": "Finance",
+        "text": "TDS certificate for last quarter not generated"
+    },
+    {
+        "department": "Finance",
+        "text": "Foreign currency reimbursement request"
+    },
+    {
+        "department": "Finance",
+        "text": "Expense report rejected without reason"
+    },
+    {
+        "department": "Finance",
+        "text": "Year-end bonus calculation discrepancy"
+    },
+    {
+        "department": "Finance",
+        "text": "Need petty cash for team outing"
+    },
+    {
+        "department": "Finance",
+        "text": "Client invoice not issued due to system error"
+    },
+    {
+        "department": "Admin",
+        "text": "Conference room booking conflict"
+    },
+    {
+        "department": "Admin",
+        "text": "Air conditioner not cooling in cabin"
+    },
+    {
+        "department": "Admin",
+        "text": "Request for stationery supplies"
+    },
+    {
+        "department": "Admin",
+        "text": "Lost office keys need replacement"
+    },
+    {
+        "department": "Admin",
+        "text": "Water dispenser not working"
+    },
+    {
+        "department": "Admin",
+        "text": "Need visitor badge for guest"
+    },
+    {
+        "department": "Admin",
+        "text": "Cafeteria food quality complaint"
+    },
+    {
+        "department": "Admin",
+        "text": "Lift under maintenance, need alternative access"
+    },
+    {
+        "department": "Admin",
+        "text": "Request for locker assignment"
+    },
+    {
+        "department": "Admin",
+        "text": "Office lighting too dim at desk area"
+    },
+    {
+        "department": "Admin",
+        "text": "Need nameplate for new cabin"
+    },
+    {
+        "department": "Admin",
+        "text": "Cleaning not done in washroom since morning"
+    },
+    {
+        "department": "Admin",
+        "text": "Request for bicycle parking stand"
+    },
+    {
+        "department": "Admin",
+        "text": "Meeting room projector not working"
+    },
+    {
+        "department": "Admin",
+        "text": "Fire extinguisher expired in hallway"
+    },
+    {
+        "department": "Operations",
+        "text": "Customer order delayed due to inventory mismatch"
+    },
+    {
+        "department": "Operations",
+        "text": "Raw material shortage on production line"
+    },
+    {
+        "department": "Operations",
+        "text": "Shipment tracking link not updating"
+    },
+    {
+        "department": "Operations",
+        "text": "Quality check failed for batch #2341"
+    },
+    {
+        "department": "Operations",
+        "text": "Vendor delivery not received within SLA"
+    },
+    {
+        "department": "Operations",
+        "text": "Machine downtime on assembly line"
+    },
+    {
+        "department": "Operations",
+        "text": "Staff absenteeism causing shift delay"
+    },
+    {
+        "department": "Operations",
+        "text": "Warehouse storage capacity exceeded"
+    },
+    {
+        "department": "Operations",
+        "text": "Safety violation reported on shop floor"
+    },
+    {
+        "department": "Operations",
+        "text": "Packaging material quality issue"
+    },
+    {
+        "department": "Operations",
+        "text": "Forklift needs maintenance"
+    },
+    {
+        "department": "Operations",
+        "text": "Inventory count mismatch after audit"
+    },
+    {
+        "department": "Operations",
+        "text": "Customer return not processed in system"
+    },
+    {
+        "department": "Operations",
+        "text": "Production schedule needs adjustment for holiday"
+    },
+    {
+        "department": "Operations",
+        "text": "Supplier invoice quantity mismatch"
+    },
+    {
+        "department": "Legal",
+        "text": "Need NDA template for client"
+    },
+    {
+        "department": "Legal",
+        "text": "Contract renewal pending signature"
+    },
+    {
+        "department": "Legal",
+        "text": "Privacy policy update required for website"
+    },
+    {
+        "department": "Legal",
+        "text": "Trademark infringement notice received"
+    },
+    {
+        "department": "Legal",
+        "text": "Need legal review of partnership agreement"
+    },
+    {
+        "department": "Legal",
+        "text": "Employee non-compete clause clarification"
+    },
+    {
+        "department": "Legal",
+        "text": "Data breach notification procedure required"
+    },
+    {
+        "department": "Legal",
+        "text": "Vendor contract missing indemnity clause"
+    },
+    {
+        "department": "Legal",
+        "text": "GDPR compliance gap identified"
+    },
+    {
+        "department": "Legal",
+        "text": "Request for legal opinion on new regulation"
+    },
+    {
+        "department": "Marketing",
+        "text": "Social media post not publishing as scheduled"
+    },
+    {
+        "department": "Marketing",
+        "text": "Need design assets for email campaign"
+    },
+    {
+        "department": "Marketing",
+        "text": "Website analytics tracking broken"
+    },
+    {
+        "department": "Marketing",
+        "text": "Ad spend limit exceeded unexpectedly"
+    },
+    {
+        "department": "Marketing",
+        "text": "Brand logo usage violation by partner"
+    },
+    {
+        "department": "Marketing",
+        "text": "Need press release approval from legal"
+    },
+    {
+        "department": "Marketing",
+        "text": "Landing page not mobile responsive"
+    },
+    {
+        "department": "Marketing",
+        "text": "Email marketing platform showing low delivery"
+    },
+    {
+        "department": "Marketing",
+        "text": "Competitor used similar tagline"
+    },
+    {
+        "department": "Marketing",
+        "text": "Need translation of brochure to Spanish"
+    },
+    {
+        "department": "Sales",
+        "text": "CRM not updating lead status"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales report showing incorrect numbers"
+    },
+    {
+        "department": "Sales",
+        "text": "Proposal template needs brand update"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer complaining about delayed follow-up"
+    },
+    {
+        "department": "Sales",
+        "text": "Discount approval not received for key deal"
+    },
+    {
+        "department": "Sales",
+        "text": "Need access to competitor pricing data"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales territory mapping needs revision"
+    },
+    {
+        "department": "Sales",
+        "text": "Invoice not generated after sales order"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer credit hold blocking new order"
+    },
+    {
+        "department": "Sales",
+        "text": "Demo account not provisioned for prospect"
+    },
+    {
+        "department": "Procurement",
+        "text": "Purchase order not approved by manager"
+    },
+    {
+        "department": "Procurement",
+        "text": "Vendor registration portal error"
+    },
+    {
+        "department": "Procurement",
+        "text": "Need to add new supplier urgently"
+    },
+    {
+        "department": "Procurement",
+        "text": "Price variance alert for raw material"
+    },
+    {
+        "department": "Procurement",
+        "text": "Delivery schedule mismatch with PO"
+    },
+    {
+        "department": "Procurement",
+        "text": "Vendor asking for advance payment"
+    },
+    {
+        "department": "Procurement",
+        "text": "Request for rate contract renewal"
+    },
+    {
+        "department": "Procurement",
+        "text": "Goods received but invoice missing"
+    },
+    {
+        "department": "Procurement",
+        "text": "Approval matrix not clear for high-value order"
+    },
+    {
+        "department": "Procurement",
+        "text": "Supplier quality audit report pending"
+    },
+    {
+        "department": "Facilities",
+        "text": "Toilet clogged on ground floor"
+    },
+    {
+        "department": "Facilities",
+        "text": "Electrical socket sparking near desk 42"
+    },
+    {
+        "department": "Facilities",
+        "text": "Window glass cracked in meeting room"
+    },
+    {
+        "department": "Facilities",
+        "text": "Pest control required in pantry area"
+    },
+    {
+        "department": "Facilities",
+        "text": "Carpet wet due to AC leakage"
+    },
+    {
+        "department": "Facilities",
+        "text": "Request for additional trash bin"
+    },
+    {
+        "department": "Facilities",
+        "text": "Door lock jammed in server room"
+    },
+    {
+        "department": "Facilities",
+        "text": "No hot water in washroom"
+    },
+    {
+        "department": "Facilities",
+        "text": "Emergency exit light not working"
+    },
+    {
+        "department": "Facilities",
+        "text": "Building intercom not functional"
+    },
+    {
+        "department": "Payroll",
+        "text": "Salary statement missing for last month"
+    },
+    {
+        "department": "Payroll",
+        "text": "Overtime payment not calculated correctly"
+    },
+    {
+        "department": "Payroll",
+        "text": "Leave encashment not added to final settlement"
+    },
+    {
+        "department": "Payroll",
+        "text": "Gratuity amount wrong in payslip"
+    },
+    {
+        "department": "Payroll",
+        "text": "Salary credited to old bank account"
+    },
+    {
+        "department": "Payroll",
+        "text": "Need payroll register for audit"
+    },
+    {
+        "department": "Payroll",
+        "text": "Loss of pay not applied correctly"
+    },
+    {
+        "department": "Payroll",
+        "text": "Provident fund account number not mentioned"
+    },
+    {
+        "department": "Payroll",
+        "text": "National holiday pay not included"
+    },
+    {
+        "department": "Payroll",
+        "text": "Arrears calculation discrepancy"
+    },
+    {
+        "department": "IT",
+        "text": "Two-factor authentication not receiving code"
+    },
+    {
+        "department": "IT",
+        "text": "USB port disabled on work laptop"
+    },
+    {
+        "department": "IT",
+        "text": "Need to recover deleted email from last week"
+    },
+    {
+        "department": "IT",
+        "text": "Video conferencing echo issue"
+    },
+    {
+        "department": "IT",
+        "text": "Unable to print from MacBook"
+    },
+    {
+        "department": "IT",
+        "text": "Browser keeps crashing on intranet site"
+    },
+    {
+        "department": "IT",
+        "text": "Headphone jack not working"
+    },
+    {
+        "department": "IT",
+        "text": "Need to install Python for project"
+    },
+    {
+        "department": "IT",
+        "text": "VPN working but no internal network access"
+    },
+    {
+        "department": "IT",
+        "text": "Scheduled task in Outlook not running"
+    },
+    {
+        "department": "HR",
+        "text": "Probation extension without intimation"
+    },
+    {
+        "department": "HR",
+        "text": "Request for sabbatical leave"
+    },
+    {
+        "department": "HR",
+        "text": "Pending promotion communication"
+    },
+    {
+        "department": "HR",
+        "text": "Need to update emergency contact number"
+    },
+    {
+        "department": "HR",
+        "text": "Background verification still in process"
+    },
+    {
+        "department": "HR",
+        "text": "Policy on remote work during bad weather"
+    },
+    {
+        "department": "HR",
+        "text": "Complaint about bias in performance review"
+    },
+    {
+        "department": "HR",
+        "text": "Request for transfer to other branch"
+    },
+    {
+        "department": "HR",
+        "text": "Need bereavement leave information"
+    },
+    {
+        "department": "HR",
+        "text": "Employee referral bonus not paid"
+    },
+    {
+        "department": "Finance",
+        "text": "Client payment not reconciled in ERP"
+    },
+    {
+        "department": "Finance",
+        "text": "Inter-department chargeback dispute"
+    },
+    {
+        "department": "Finance",
+        "text": "Need to raise credit note for customer"
+    },
+    {
+        "department": "Finance",
+        "text": "Tax invoice format not compliant with new rules"
+    },
+    {
+        "department": "Finance",
+        "text": "Request for additional corporate card"
+    },
+    {
+        "department": "Finance",
+        "text": "Depreciation calculation error in asset register"
+    },
+    {
+        "department": "Finance",
+        "text": "Need ledger report for GST filing"
+    },
+    {
+        "department": "Finance",
+        "text": "Unidentified payment received in bank"
+    },
+    {
+        "department": "Finance",
+        "text": "Mileage reimbursement rate not updated"
+    },
+    {
+        "department": "Finance",
+        "text": "Bank guarantee application pending"
+    },
+    {
+        "department": "Admin",
+        "text": "Visitor parking full, guest turned away"
+    },
+    {
+        "department": "Admin",
+        "text": "Need to courier documents urgently"
+    },
+    {
+        "department": "Admin",
+        "text": "Pantry coffee machine not working"
+    },
+    {
+        "department": "Admin",
+        "text": "Desk partition broken"
+    },
+    {
+        "department": "Admin",
+        "text": "Request for temporary badge for contractor"
+    },
+    {
+        "department": "Admin",
+        "text": "Building security let in unauthorized person"
+    },
+    {
+        "department": "Admin",
+        "text": "Noise complaint from adjacent office"
+    },
+    {
+        "department": "Admin",
+        "text": "Need to reserve boardroom for investor meet"
+    },
+    {
+        "department": "Admin",
+        "text": "Stationery request not fulfilled"
+    },
+    {
+        "department": "Admin",
+        "text": "Visitor management system down"
+    },
+    {
+        "department": "Operations",
+        "text": "Routing guide not followed by carrier"
+    },
+    {
+        "department": "Operations",
+        "text": "Batch record missing for product release"
+    },
+    {
+        "department": "Operations",
+        "text": "Equipment calibration overdue"
+    },
+    {
+        "department": "Operations",
+        "text": "Warehouse picking error rate high"
+    },
+    {
+        "department": "Operations",
+        "text": "SOP not updated for new process"
+    },
+    {
+        "department": "Operations",
+        "text": "Temperature excursion in cold storage"
+    },
+    {
+        "department": "Operations",
+        "text": "Order fulfillment SLA breached"
+    },
+    {
+        "department": "Operations",
+        "text": "Labeling error on final product"
+    },
+    {
+        "department": "Operations",
+        "text": "Shift handover not properly documented"
+    },
+    {
+        "department": "Operations",
+        "text": "Logistics partner lost a shipment"
+    },
+    {
+        "department": "Legal",
+        "text": "Shareholder agreement needs notarization"
+    },
+    {
+        "department": "Legal",
+        "text": "Response to legal notice overdue"
+    },
+    {
+        "department": "Legal",
+        "text": "Labor law compliance checklist required"
+    },
+    {
+        "department": "Legal",
+        "text": "IP assignment agreement for new hire"
+    },
+    {
+        "department": "Legal",
+        "text": "License agreement termination clause unclear"
+    },
+    {
+        "department": "Legal",
+        "text": "Data processing agreement missing signature"
+    },
+    {
+        "department": "Legal",
+        "text": "Cease and desist letter received from competitor"
+    },
+    {
+        "department": "Legal",
+        "text": "Need escrow agreement for client"
+    },
+    {
+        "department": "Legal",
+        "text": "Regulatory filing deadline approaching"
+    },
+    {
+        "department": "Legal",
+        "text": "Board resolution copy required for bank"
+    },
+    {
+        "department": "Marketing",
+        "text": "SEO ranking dropped significantly"
+    },
+    {
+        "department": "Marketing",
+        "text": "Need QR code for event registration"
+    },
+    {
+        "department": "Marketing",
+        "text": "Trade show booth design not approved"
+    },
+    {
+        "department": "Marketing",
+        "text": "Influencer contract missing deliverables"
+    },
+    {
+        "department": "Marketing",
+        "text": "Email open rate below benchmark"
+    },
+    {
+        "department": "Marketing",
+        "text": "Video thumbnail not displaying correctly"
+    },
+    {
+        "department": "Marketing",
+        "text": "Need to pull outdated blog post"
+    },
+    {
+        "department": "Marketing",
+        "text": "Pixel not firing on thank you page"
+    },
+    {
+        "department": "Marketing",
+        "text": "Hashtag campaign not trending as expected"
+    },
+    {
+        "department": "Marketing",
+        "text": "Print ad proof has spelling mistake"
+    },
+    {
+        "department": "Sales",
+        "text": "Salesforce dashboard showing wrong pipeline"
+    },
+    {
+        "department": "Sales",
+        "text": "Quote not generating due to missing price book"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer wants contract amendment"
+    },
+    {
+        "department": "Sales",
+        "text": "Lead duplication in CRM"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales kit missing new product brochure"
+    },
+    {
+        "department": "Sales",
+        "text": "Territory realignment not yet effective"
+    },
+    {
+        "department": "Sales",
+        "text": "Deal registration denied for partner"
+    },
+    {
+        "department": "Sales",
+        "text": "Need non-disclosure agreement signed quickly"
+    },
+    {
+        "department": "Sales",
+        "text": "Monthly sales target not visible in portal"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer reference needed for case study"
+    },
+    {
+        "department": "Procurement",
+        "text": "Request for quotation not sent to enough vendors"
+    },
+    {
+        "department": "Procurement",
+        "text": "Consumable stock below reorder level"
+    },
+    {
+        "department": "Procurement",
+        "text": "Vendor performance scorecard not updated"
+    },
+    {
+        "department": "Procurement",
+        "text": "Contract expiry reminder not received"
+    },
+    {
+        "department": "Procurement",
+        "text": "Sole source justification needed"
+    },
+    {
+        "department": "Procurement",
+        "text": "Reverse auction platform login issue"
+    },
+    {
+        "department": "Procurement",
+        "text": "Purchase requisition stuck in workflow"
+    },
+    {
+        "department": "Procurement",
+        "text": "Supplier diversity reporting required"
+    },
+    {
+        "department": "Procurement",
+        "text": "Damaged goods return process not clear"
+    },
+    {
+        "department": "Procurement",
+        "text": "Need to amend PO after approval"
+    },
+    {
+        "department": "Facilities",
+        "text": "Lounge furniture stained and torn"
+    },
+    {
+        "department": "Facilities",
+        "text": "Keycard access not working after hours"
+    },
+    {
+        "department": "Facilities",
+        "text": "Ceiling tile water damage"
+    },
+    {
+        "department": "Facilities",
+        "text": "Gym equipment treadmill broken"
+    },
+    {
+        "department": "Facilities",
+        "text": "Nursery room lock broken"
+    },
+    {
+        "department": "Facilities",
+        "text": "Window blinds stuck"
+    },
+    {
+        "department": "Facilities",
+        "text": "Floor waxing overdue, slippery spots"
+    },
+    {
+        "department": "Facilities",
+        "text": "Bicycle tire pump missing"
+    },
+    {
+        "department": "Facilities",
+        "text": "EV charging station not functional"
+    },
+    {
+        "department": "Facilities",
+        "text": "Signage for exit blocked by new cabinet"
+    },
+    {
+        "department": "Payroll",
+        "text": "Tax return form not available in portal"
+    },
+    {
+        "department": "Payroll",
+        "text": "Salary certificate for visa application"
+    },
+    {
+        "department": "Payroll",
+        "text": "Payroll input cutoff not extended despite holiday"
+    },
+    {
+        "department": "Payroll",
+        "text": "Relocation reimbursement not processed"
+    },
+    {
+        "department": "Payroll",
+        "text": "Minimum wage compliance check failed"
+    },
+    {
+        "department": "Payroll",
+        "text": "Commission missing from sales rep payroll"
+    },
+    {
+        "department": "Payroll",
+        "text": "Payroll register showing ghost employee"
+    },
+    {
+        "department": "Payroll",
+        "text": "Need to reverse salary overpayment"
+    },
+    {
+        "department": "Payroll",
+        "text": "Year-end adjustment not reflecting"
+    },
+    {
+        "department": "Payroll",
+        "text": "Union dues deduction error"
+    },
+    {
+        "department": "HR",
+        "text": "Workplace accommodation request for disability"
+    },
+    {
+        "department": "HR",
+        "text": "Need anti-harassment training certificate"
+    },
+    {
+        "department": "HR",
+        "text": "Employee engagement survey link not working"
+    },
+    {
+        "department": "HR",
+        "text": "Request to revoke resignation"
+    },
+    {
+        "department": "HR",
+        "text": "HRIS not showing correct reporting manager"
+    },
+    {
+        "department": "HR",
+        "text": "Need to change gender marker in records"
+    },
+    {
+        "department": "HR",
+        "text": "Mediclaim card not received after 3 months"
+    },
+    {
+        "department": "HR",
+        "text": "Performance improvement plan documentation missing"
+    },
+    {
+        "department": "HR",
+        "text": "Request for leave without pay for higher studies"
+    },
+    {
+        "department": "HR",
+        "text": "Settlement amount dispute after exit"
+    },
+    {
+        "department": "IT",
+        "text": "Zoom recording not saving to cloud"
+    },
+    {
+        "department": "IT",
+        "text": "Need to restore previous version of file from server"
+    },
+    {
+        "department": "IT",
+        "text": "Shared calendar showing wrong time zone"
+    },
+    {
+        "department": "IT",
+        "text": "Mouse double-clicking issue"
+    },
+    {
+        "department": "IT",
+        "text": "Cable management under desk hazardous"
+    },
+    {
+        "department": "IT",
+        "text": "VoIP phone static on all calls"
+    },
+    {
+        "department": "IT",
+        "text": "Unable to join domain after reboot"
+    },
+    {
+        "department": "IT",
+        "text": "Software update failing with error code 0x800f0922"
+    },
+    {
+        "department": "IT",
+        "text": "External drive not detected"
+    },
+    {
+        "department": "IT",
+        "text": "SAP GUI connection timeout"
+    },
+    {
+        "department": "Finance",
+        "text": "Check lost in mail, need stop payment"
+    },
+    {
+        "department": "Finance",
+        "text": "Auditor request for bank reconciliation"
+    },
+    {
+        "department": "Finance",
+        "text": "Credit card transaction disputed"
+    },
+    {
+        "department": "Finance",
+        "text": "Need to set up recurring payment for lease"
+    },
+    {
+        "department": "Finance",
+        "text": "Expense claim above limit requires justification"
+    },
+    {
+        "department": "Finance",
+        "text": "Invoice booked to wrong cost center"
+    },
+    {
+        "department": "Finance",
+        "text": "Intercompany reconciliation mismatch"
+    },
+    {
+        "department": "Finance",
+        "text": "Write-off approval for bad debt"
+    },
+    {
+        "department": "Finance",
+        "text": "Need deferred revenue schedule"
+    },
+    {
+        "department": "Finance",
+        "text": "Budget holder change not updated in system"
+    },
+    {
+        "department": "Admin",
+        "text": "Office plants dying, need maintenance"
+    },
+    {
+        "department": "Admin",
+        "text": "Mosquito infestation near cafeteria"
+    },
+    {
+        "department": "Admin",
+        "text": "Chair armrest broken off"
+    },
+    {
+        "department": "Admin",
+        "text": "Request to reheat food in pantry microwave broken"
+    },
+    {
+        "department": "Admin",
+        "text": "Whiteboard marker dry, none available"
+    },
+    {
+        "department": "Admin",
+        "text": "Fire drill not conducted this quarter"
+    },
+    {
+        "department": "Admin",
+        "text": "Lost & found box overflowing"
+    },
+    {
+        "department": "Admin",
+        "text": "Need to ship laptop to remote employee"
+    },
+    {
+        "department": "Admin",
+        "text": "Photocopier paper jam repeatedly"
+    },
+    {
+        "department": "Admin",
+        "text": "Office music system too loud"
+    },
+    {
+        "department": "Operations",
+        "text": "Bill of lading error needs correction"
+    },
+    {
+        "department": "Operations",
+        "text": "Safety goggles not available for all staff"
+    },
+    {
+        "department": "Operations",
+        "text": "Work order not printed at workstation"
+    },
+    {
+        "department": "Operations",
+        "text": "Conveyor belt motor overheating"
+    },
+    {
+        "department": "Operations",
+        "text": "Cycle count variance above threshold"
+    },
+    {
+        "department": "Operations",
+        "text": "Scrap disposal not scheduled this month"
+    },
+    {
+        "department": "Operations",
+        "text": "Document control number missing on revision"
+    },
+    {
+        "department": "Operations",
+        "text": "Cross-training not completed for backup staff"
+    },
+    {
+        "department": "Operations",
+        "text": "Pallet jack needs new wheels"
+    },
+    {
+        "department": "Operations",
+        "text": "Overhead crane inspection overdue"
+    },
+    {
+        "department": "Legal",
+        "text": "Conflict of interest disclosure form required"
+    },
+    {
+        "department": "Legal",
+        "text": "Subpoena received for employee records"
+    },
+    {
+        "department": "Legal",
+        "text": "Joint venture agreement draft for review"
+    },
+    {
+        "department": "Legal",
+        "text": "Licensing audit notice from software vendor"
+    },
+    {
+        "department": "Legal",
+        "text": "Need legal hold notice for litigation"
+    },
+    {
+        "department": "Legal",
+        "text": "Export control classification needed"
+    },
+    {
+        "department": "Legal",
+        "text": "Proxy statement filing deadline"
+    },
+    {
+        "department": "Legal",
+        "text": "Non-solicitation clause enforcement"
+    },
+    {
+        "department": "Legal",
+        "text": "Data subject access request received"
+    },
+    {
+        "department": "Legal",
+        "text": "Merger due diligence checklist"
+    },
+    {
+        "department": "Marketing",
+        "text": "Customer testimonial release form missing"
+    },
+    {
+        "department": "Marketing",
+        "text": "YouTube channel hacked, videos deleted"
+    },
+    {
+        "department": "Marketing",
+        "text": "Affiliate tracking link broken"
+    },
+    {
+        "department": "Marketing",
+        "text": "Product launch press kit not distributed"
+    },
+    {
+        "department": "Marketing",
+        "text": "Market research survey incentive not paid"
+    },
+    {
+        "department": "Marketing",
+        "text": "Retargeting pixel not firing correctly"
+    },
+    {
+        "department": "Marketing",
+        "text": "Case study approval from legal pending"
+    },
+    {
+        "department": "Marketing",
+        "text": "Trade show lead scanner not syncing"
+    },
+    {
+        "department": "Marketing",
+        "text": "Competitor ad monitoring report late"
+    },
+    {
+        "department": "Marketing",
+        "text": "Podcast equipment recording poor audio"
+    },
+    {
+        "department": "Sales",
+        "text": "Proposal deadline missed due to approval delay"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales collateral version mismatch"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer wants to downgrade subscription"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales commission statement not received"
+    },
+    {
+        "department": "Sales",
+        "text": "Renewal quote not generated automatically"
+    },
+    {
+        "department": "Sales",
+        "text": "Opportunity stage stuck in workflow"
+    },
+    {
+        "department": "Sales",
+        "text": "Contract redlining tool not working"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer success manager not assigned"
+    },
+    {
+        "department": "Sales",
+        "text": "Price increase notification not sent"
+    },
+    {
+        "department": "Sales",
+        "text": "Partner portal access revoked mistakenly"
+    },
+    {
+        "department": "Procurement",
+        "text": "Supply chain disruption contingency plan needed"
+    },
+    {
+        "department": "Procurement",
+        "text": "Purchase order lost in system"
+    },
+    {
+        "department": "Procurement",
+        "text": "Shipping terms not aligned with incoterms"
+    },
+    {
+        "department": "Procurement",
+        "text": "Vendor asking for early payment discount"
+    },
+    {
+        "department": "Procurement",
+        "text": "Stock transfer order not acknowledged"
+    },
+    {
+        "department": "Procurement",
+        "text": "RFP response evaluation delayed"
+    },
+    {
+        "department": "Procurement",
+        "text": "Preferred vendor list not updated"
+    },
+    {
+        "department": "Procurement",
+        "text": "Contractor timesheet approval missing"
+    },
+    {
+        "department": "Procurement",
+        "text": "Lease agreement renewal option not exercised"
+    },
+    {
+        "department": "Procurement",
+        "text": "Material safety data sheet missing for chemical"
+    },
+    {
+        "department": "Facilities",
+        "text": "Recycling bins not emptied"
+    },
+    {
+        "department": "Facilities",
+        "text": "Hand sanitizer dispensers empty"
+    },
+    {
+        "department": "Facilities",
+        "text": "Elevator gets stuck between floors occasionally"
+    },
+    {
+        "department": "Facilities",
+        "text": "Wet floor sign missing after mopping"
+    },
+    {
+        "department": "Facilities",
+        "text": "Emergency generator test overdue"
+    },
+    {
+        "department": "Facilities",
+        "text": "Shower drain clogged in wellness room"
+    },
+    {
+        "department": "Facilities",
+        "text": "Mailroom package misdelivered"
+    },
+    {
+        "department": "Facilities",
+        "text": "HVAC filter replacement schedule not followed"
+    },
+    {
+        "department": "Facilities",
+        "text": "Desk phone cord frayed"
+    },
+    {
+        "department": "Facilities",
+        "text": "Security camera blind spot at back door"
+    },
+    {
+        "department": "Payroll",
+        "text": "State tax withholding wrong after relocation"
+    },
+    {
+        "department": "Payroll",
+        "text": "401k contribution not matching election"
+    },
+    {
+        "department": "Payroll",
+        "text": "Payroll reversal for terminated employee"
+    },
+    {
+        "department": "Payroll",
+        "text": "Garnishment order not implemented"
+    },
+    {
+        "department": "Payroll",
+        "text": "Sign-on bonus repayment not deducted"
+    },
+    {
+        "department": "Payroll",
+        "text": "Retroactive pay for promotion not processed"
+    },
+    {
+        "department": "Payroll",
+        "text": "Child support deduction missing"
+    },
+    {
+        "department": "Payroll",
+        "text": "Payroll register out of balance"
+    },
+    {
+        "department": "Payroll",
+        "text": "ROE not issued for former employee"
+    },
+    {
+        "department": "Payroll",
+        "text": "Shift differential not applied for night shift"
+    },
+    {
+        "department": "IT",
+        "text": "VMware tools outdated on virtual machine"
+    },
+    {
+        "department": "IT",
+        "text": "Firmware update failed on network switch"
+    },
+    {
+        "department": "IT",
+        "text": "Backup job failed for file server"
+    },
+    {
+        "department": "IT",
+        "text": "SSL certificate expired on internal portal"
+    },
+    {
+        "department": "IT",
+        "text": "Spam filter blocking client domain"
+    },
+    {
+        "department": "IT",
+        "text": "OneDrive sync conflict duplicates files"
+    },
+    {
+        "department": "IT",
+        "text": "Legacy application not compatible with Windows 11"
+    },
+    {
+        "department": "IT",
+        "text": "Bluetooth speaker pairing issue"
+    },
+    {
+        "department": "IT",
+        "text": "RDP session disconnected frequently"
+    },
+    {
+        "department": "IT",
+        "text": "SAML authentication failing for SaaS app"
+    },
+    {
+        "department": "HR",
+        "text": "Exit interview not scheduled after resignation"
+    },
+    {
+        "department": "HR",
+        "text": "Employee stock option plan details needed"
+    },
+    {
+        "department": "HR",
+        "text": "Wellness program reimbursement denied"
+    },
+    {
+        "department": "HR",
+        "text": "Childcare facility waitlist policy"
+    },
+    {
+        "department": "HR",
+        "text": "Mandatory training not assigned to new hire"
+    },
+    {
+        "department": "HR",
+        "text": "HR policy on second job unclear"
+    },
+    {
+        "department": "HR",
+        "text": "Employee grievance not acknowledged"
+    },
+    {
+        "department": "HR",
+        "text": "Leave donation request for colleague"
+    },
+    {
+        "department": "HR",
+        "text": "Pay grade change not communicated"
+    },
+    {
+        "department": "HR",
+        "text": "Bond agreement terms discrepancy"
+    },
+    {
+        "department": "Finance",
+        "text": "Check printing alignment off"
+    },
+    {
+        "department": "Finance",
+        "text": "EDI payment rejected by bank"
+    },
+    {
+        "department": "Finance",
+        "text": "Travel advance not settled after trip"
+    },
+    {
+        "department": "Finance",
+        "text": "Royalty calculation error in report"
+    },
+    {
+        "department": "Finance",
+        "text": "Capital lease versus operating lease classification"
+    },
+    {
+        "department": "Finance",
+        "text": "Escheatment process for unclaimed checks"
+    },
+    {
+        "department": "Finance",
+        "text": "Foreign exchange gain/loss not booked"
+    },
+    {
+        "department": "Finance",
+        "text": "Cost allocation key incorrectly set"
+    },
+    {
+        "department": "Finance",
+        "text": "Working capital report missing"
+    },
+    {
+        "department": "Finance",
+        "text": "Audit trail disabled in expense system"
+    },
+    {
+        "department": "Admin",
+        "text": "Notary service request for documents"
+    },
+    {
+        "department": "Admin",
+        "text": "Lost umbrella in office, need to check lost and found"
+    },
+    {
+        "department": "Admin",
+        "text": "Coffee vending machine taking money but no coffee"
+    },
+    {
+        "department": "Admin",
+        "text": "Office address update on letterhead"
+    },
+    {
+        "department": "Admin",
+        "text": "Door closer mechanism too slow"
+    },
+    {
+        "department": "Admin",
+        "text": "Carpenter needed for drawer repair"
+    },
+    {
+        "department": "Admin",
+        "text": "Company vehicle booking conflict"
+    },
+    {
+        "department": "Admin",
+        "text": "Emergency contact list not posted"
+    },
+    {
+        "department": "Admin",
+        "text": "Water cooler needs filter change"
+    },
+    {
+        "department": "Admin",
+        "text": "Desk partition fabric torn"
+    },
+    {
+        "department": "Operations",
+        "text": "SAP production order confirmation error"
+    },
+    {
+        "department": "Operations",
+        "text": "Safety data sheet not accessible on floor"
+    },
+    {
+        "department": "Operations",
+        "text": "Non-conforming material quarantine process"
+    },
+    {
+        "department": "Operations",
+        "text": "Line balancing issue causing bottleneck"
+    },
+    {
+        "department": "Operations",
+        "text": "Kanban card missing for component"
+    },
+    {
+        "department": "Operations",
+        "text": "OEE calculation incorrect in dashboard"
+    },
+    {
+        "department": "Operations",
+        "text": "First pass yield below target"
+    },
+    {
+        "department": "Operations",
+        "text": "Rework area overcrowded"
+    },
+    {
+        "department": "Operations",
+        "text": "Tool shadow board incomplete"
+    },
+    {
+        "department": "Operations",
+        "text": "Workstation ergonomics assessment needed"
+    },
+    {
+        "department": "Legal",
+        "text": "Bankruptcy filing by customer impacts receivable"
+    },
+    {
+        "department": "Legal",
+        "text": "Insurance policy coverage gap identified"
+    },
+    {
+        "department": "Legal",
+        "text": "Whistleblower complaint received"
+    },
+    {
+        "department": "Legal",
+        "text": "Anti-bribery policy exception request"
+    },
+    {
+        "department": "Legal",
+        "text": "Legal entity rationalization project"
+    },
+    {
+        "department": "Legal",
+        "text": "Promissory note template needed"
+    },
+    {
+        "department": "Legal",
+        "text": "Settlement agreement signed but not executed"
+    },
+    {
+        "department": "Legal",
+        "text": "Corporate record retention schedule update"
+    },
+    {
+        "department": "Legal",
+        "text": "Trade restriction screening for new vendor"
+    },
+    {
+        "department": "Legal",
+        "text": "Power of attorney renewal"
+    },
+    {
+        "department": "Marketing",
+        "text": "Banner ad click-through rate dropped"
+    },
+    {
+        "department": "Marketing",
+        "text": "Podcast guest no-show for recording"
+    },
+    {
+        "department": "Marketing",
+        "text": "Landing page A/B test paused accidentally"
+    },
+    {
+        "department": "Marketing",
+        "text": "UTM parameter broken in campaign URL"
+    },
+    {
+        "department": "Marketing",
+        "text": "Blog comment spam not filtered"
+    },
+    {
+        "department": "Marketing",
+        "text": "Infographic outdated, needs refresh"
+    },
+    {
+        "department": "Marketing",
+        "text": "Event WiFi not provided to exhibitors"
+    },
+    {
+        "department": "Marketing",
+        "text": "Product packaging copy error"
+    },
+    {
+        "department": "Marketing",
+        "text": "SurveyMonkey account locked"
+    },
+    {
+        "department": "Marketing",
+        "text": "Sponsorship deliverable not fulfilled by partner"
+    },
+    {
+        "department": "Sales",
+        "text": "Contract auto-renewal not honored"
+    },
+    {
+        "department": "Sales",
+        "text": "Lost sale reason not captured in CRM"
+    },
+    {
+        "department": "Sales",
+        "text": "Cross-sell opportunity flagged incorrectly"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales forecast accuracy below threshold"
+    },
+    {
+        "department": "Sales",
+        "text": "Prospect not receiving follow-up emails"
+    },
+    {
+        "department": "Sales",
+        "text": "Quote validity period expired before signature"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales activity not syncing to mobile app"
+    },
+    {
+        "department": "Sales",
+        "text": "Customer requested callback not returned"
+    },
+    {
+        "department": "Sales",
+        "text": "Sales territory split not yet assigned"
+    },
+    {
+        "department": "Sales",
+        "text": "Competitive battlecard not updated"
+    },
+    {
+        "department": "Procurement",
+        "text": "Green procurement policy non-compliance"
+    },
+    {
+        "department": "Procurement",
+        "text": "Invoice price mismatch with PO"
+    },
+    {
+        "department": "Procurement",
+        "text": "Vendor diversity spend report required"
+    },
+    {
+        "department": "Procurement",
+        "text": "Tender submission portal down"
+    },
+    {
+        "department": "Procurement",
+        "text": "Contract change order process not clear"
+    },
+    {
+        "department": "Procurement",
+        "text": "Supply risk assessment incomplete"
+    },
+    {
+        "department": "Procurement",
+        "text": "Purchase card transaction missing receipt"
+    },
+    {
+        "department": "Procurement",
+        "text": "Vendor payment terms not standardized"
+    },
+    {
+        "department": "Procurement",
+        "text": "Electronic catalog not updated with new prices"
+    },
+    {
+        "department": "Procurement",
+        "text": "Blanket PO release limit exceeded"
+    },
+    {
+        "department": "Facilities",
+        "text": "Bicycle rack full, need expansion"
+    },
+    {
+        "department": "Facilities",
+        "text": "Ceiling fan wobbling dangerously"
+    },
+    {
+        "department": "Facilities",
+        "text": "Carpet cleaning due for executive area"
+    },
+    {
+        "department": "Facilities",
+        "text": "Door sweep missing, draft coming in"
+    },
+    {
+        "department": "Facilities",
+        "text": "Filing cabinet drawer stuck"
+    },
+    {
+        "department": "Facilities",
+        "text": "Heating not working in server room"
+    },
+    {
+        "department": "Facilities",
+        "text": "Ice machine in pantry not making ice"
+    },
+    {
+        "department": "Facilities",
+        "text": "Janitor closet left unlocked"
+    },
+    {
+        "department": "Facilities",
+        "text": "Keyboard tray broken under desk"
+    },
+    {
+        "department": "Facilities",
+        "text": "Lockers need combination reset"
+    },
+    {
+        "department": "Payroll",
+        "text": "Payroll tax deposit late penalty notice"
+    },
+    {
+        "department": "Payroll",
+        "text": "Reimbursement gross-up miscalculation"
+    },
+    {
+        "department": "Payroll",
+        "text": "Stock vesting proceeds not on payslip"
+    },
+    {
+        "department": "Payroll",
+        "text": "Telecommuting stipend missing"
+    },
+    {
+        "department": "Payroll",
+        "text": "Uniform allowance not paid"
+    },
+    {
+        "department": "Payroll",
+        "text": "Vacation payout tax withholding wrong"
+    },
+    {
+        "department": "Payroll",
+        "text": "Workers' comp premium deducted in error"
+    },
+    {
+        "department": "Payroll",
+        "text": "Year-to-date earnings discrepancy"
+    },
+    {
+        "department": "Payroll",
+        "text": "ZIP code error affecting local tax"
+    },
+    {
+        "department": "Payroll",
+        "text": "Payroll calendar not published for next year"
+    }
+]

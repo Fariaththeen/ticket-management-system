@@ -1,0 +1,178 @@
+[
+    {
+        "department": "HR",
+        "description": "Handles leave requests, attendance corrections, onboarding, resignation, employee benefits, promotions and policy-related queries.",
+        "keywords": [
+            "leave",
+            "attendance",
+            "onboarding",
+            "joining",
+            "resignation",
+            "promotion",
+            "holiday",
+            "vacation",
+            "benefits",
+            "employee"
+        ]
+    },
+    {
+        "department": "Finance",
+        "description": "Handles salary issues, payroll, reimbursements, invoices, tax deductions, bonus payments and financial requests.",
+        "keywords": [
+            "salary",
+            "payroll",
+            "reimbursement",
+            "invoice",
+            "payment",
+            "bonus",
+            "claim",
+            "tax",
+            "deduction",
+            "payslip"
+        ]
+    },
+    {
+        "department": "IT",
+        "description": "Handles laptop issues, software installation, VPN access, email problems, password resets and technical support.",
+        "keywords": [
+            "vpn",
+            "laptop",
+            "software",
+            "outlook",
+            "email",
+            "network",
+            "login",
+            "password",
+            "system",
+            "access"
+        ]
+    },
+    {
+        "department": "Admin",
+        "description": "Handles ID cards, office facilities, transportation, seating arrangements and workplace infrastructure.",
+        "keywords": [
+            "id card",
+            "transport",
+            "bus",
+            "cab",
+            "office",
+            "chair",
+            "desk",
+            "facility",
+            "parking",
+            "workspace"
+        ]
+    },
+    {
+        "department": "Operations",
+        "description": "Handles production issues, inventory management, supply chain, logistics, quality control and vendor coordination.",
+        "keywords": [
+            "inventory",
+            "production",
+            "shipment",
+            "logistics",
+            "quality",
+            "vendor",
+            "warehouse",
+            "batch",
+            "order",
+            "supply"
+        ]
+    },
+    {
+        "department": "Legal",
+        "description": "Handles contracts, NDAs, compliance, regulatory filings, litigation support, intellectual property and policy reviews.",
+        "keywords": [
+            "contract",
+            "nda",
+            "compliance",
+            "legal",
+            "litigation",
+            "ip",
+            "trademark",
+            "gdpr",
+            "agreement",
+            "regulatory"
+        ]
+    },
+    {
+        "department": "Marketing",
+        "description": "Handles campaigns, social media, website content, analytics, branding, events and promotional materials.",
+        "keywords": [
+            "campaign",
+            "social media",
+            "website",
+            "analytics",
+            "branding",
+            "event",
+            "email",
+            "seo",
+            "content",
+            "advertising"
+        ]
+    },
+    {
+        "department": "Sales",
+        "description": "Handles CRM updates, customer proposals, lead management, discounts, contracts and sales reporting.",
+        "keywords": [
+            "crm",
+            "lead",
+            "proposal",
+            "customer",
+            "discount",
+            "sales",
+            "quote",
+            "contract",
+            "opportunity",
+            "pipeline"
+        ]
+    },
+    {
+        "department": "Procurement",
+        "description": "Handles purchase orders, vendor management, supplier onboarding, purchase requisitions and contract renewals.",
+        "keywords": [
+            "purchase order",
+            "vendor",
+            "supplier",
+            "procurement",
+            "rfp",
+            "quotation",
+            "contract",
+            "requisition",
+            "sourcing",
+            "supply"
+        ]
+    },
+    {
+        "department": "Facilities",
+        "description": "Handles building maintenance, cleaning, repairs, security access, utilities and office equipment.",
+        "keywords": [
+            "ac",
+            "lighting",
+            "repair",
+            "cleaning",
+            "maintenance",
+            "bathroom",
+            "electrical",
+            "plumbing",
+            "security",
+            "door"
+        ]
+    },
+    {
+        "department": "Payroll",
+        "description": "Handles salary processing, tax withholding, overtime, deductions, payslip generation and final settlements.",
+        "keywords": [
+            "payslip",
+            "overtime",
+            "deduction",
+            "tax",
+            "salary",
+            "settlement",
+            "provident fund",
+            "gratuity",
+            "commission",
+            "arrears"
+        ]
+    }
+]
